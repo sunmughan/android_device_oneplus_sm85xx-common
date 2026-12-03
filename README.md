@@ -110,3 +110,11 @@ sizes, group names, fstab patterns) are device facts, not creative
 expression. If this tree is published with patched OrangeFox code,
 the OrangeFox GPLv3 obligations for the combined work apply to the
 fork as a whole (see PHASE-0-READINESS.md).
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
